@@ -1,4 +1,4 @@
-# Kayden Tan
+# Keng Xiang Tan (Kayden Tan)
 
 **Computer Science Graduate | Applied AI & Software Engineering**
 
